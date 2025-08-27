@@ -63,18 +63,7 @@ here are the main packages i used:
 2. **React icons error** - forgot to install react-icons package
 3. **UUID error** - needed to install uuid package for generating unique ids
 
-## File Structure
 
-```
-src/
-  components/
-    Navbar.jsx
-  App.jsx
-  main.jsx
-  index.css
-postcss.config.js
-tailwind.config.js
-```
 
 ## What i learned
 
@@ -96,9 +85,6 @@ big thanks to **Code with Harry** bhai for his amazing tutorials. without his vi
 - add priority levels
 - maybe add dark mode
 
-## Screenshots
-
-(you can add screenshots here later)
 
 ---
 
